@@ -59,7 +59,7 @@ ${userQuestion}
     method: "POST",
     headers: {
         "Content-Type": "application/json",
-        Authorization: "Bearer gsk_your_actual_groq_key"
+        Authorization: "Bearer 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"
     },
     body: JSON.stringify({
         model: "llama-3.3-70b-versatile",
